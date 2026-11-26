@@ -316,6 +316,17 @@ const menuProducts = {
             price: 460,
             image: 'images/pasta/Halfsize/Halfsize-PastaDelPastore.jpg',
             available: true
+        },
+        {
+            id: 'pasta-013',
+            nameItalian: 'Carbonara Pasta',
+            nameEnglish: '',
+            nameArabic: 'باستا كاربونارا ',
+            ingredients: 'Parmesan, Pecorino, Beef Bacon',
+            ingredientsArabic: 'بارميجان + بيكورينو + بيف بيكون',
+            price: 395,
+            image: 'images/pasta/Halfsize/Halfsize-PastaDelPastore.jpg',
+            available: true
         }
     ],
     
