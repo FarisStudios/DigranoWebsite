@@ -325,7 +325,7 @@ const menuProducts = {
             ingredients: 'Parmesan, Pecorino, Beef Bacon',
             ingredientsArabic: 'بارميجان + بيكورينو + بيف بيكون',
             price: 395,
-            image: 'images/pasta/Halfsize/Halfsize-PastaDelPastore.jpg',
+            image: 'images/pasta/Carbonara.jpg',
             available: true
         }
     ],
