@@ -496,6 +496,17 @@ schiacciata: [
     beverages: [
         {
             id: 'bev-001',
+            nameItalian: 'Water',
+            nameEnglish: '',
+            nameArabic: 'مياه',
+            ingredients: '',
+            ingredientsArabic: '',
+            price: 15,
+            image: 'images/Drinks/Halfsize-Water.png',
+            available: true
+        },
+        {
+            id: 'bev-002',
             nameItalian: 'Sparkling Water',
             nameEnglish: '',
             nameArabic: 'مياه غازية',
@@ -506,7 +517,7 @@ schiacciata: [
             available: true
         },
         {
-            id: 'bev-002',
+            id: 'bev-003',
             nameItalian: 'V-Cola',
             nameEnglish: '',
             nameArabic: 'كولا',
@@ -517,7 +528,7 @@ schiacciata: [
             available: true
         },
         {
-            id: 'bev-003',
+            id: 'bev-004',
             nameItalian: 'Tiramisu',
             nameEnglish: '',
             nameArabic: 'تيراميسو',
@@ -531,6 +542,19 @@ schiacciata: [
             labelArabic2: "حجم وسط",
             image: 'images/Drinks/Halfsize-Tiramisu.jpg',
             available: false
+        },
+        {
+            id: 'bev-005',
+            nameItalian: 'Single Espresso',
+            nameEnglish: '',
+            nameArabic: 'اسبريسو سنجل شوت',
+            ingredients: '',
+            ingredientsArabic: '',
+            price: 75,
+            label1: "Large Size",
+            labelArabic1: "حجم كبير",
+            image: 'images/Drinks/Espresso.png',
+            available: true
         },
     ]
 
